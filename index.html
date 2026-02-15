@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Lovely Sis ❤️</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background: linear-gradient(135deg, #ff758c, #ff7eb3);
+    overflow-x:hidden;
+}
+
+/* Floating hearts */
+.heart{
+    position:absolute;
+    color:white;
+    animation: float 6s linear infinite;
+}
+
+@keyframes float{
+    0%{
+        transform:translateY(100vh);
+        opacity:1;
+    }
+    100%{
+        transform:translateY(-10vh);
+        opacity:0;
+    }
+}
+
+.container{
+    background:white;
+    width:95%;
+    max-width:700px;
+    padding:25px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 15px 30px rgba(0,0,0,0.2);
+}
+
+.container img{
+    width:200px;
+    height:200px;
+    object-fit:cover;
+    border-radius:50%;
+    border:3px solid #ff4d6d;
+    margin-bottom:20px;
+}
+
+h1{
+    color:#ff4d6d;
+    font-size:2.2rem;
+}
+
+p{
+    margin:15px 0;
+    color:#555;
+    font-size:1.1rem;
+}
+
+button{
+    padding:12px 25px;
+    border:none;
+    border-radius:15px;
+    background:#ff4d6d;
+    color:white;
+    font-size:1rem;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.1);
+    background:#e63950;
+}
+
+#message{
+    margin-top:20px;
+    display:none;
+    font-size:1.2rem;
+    color:#ff4d6d;
+    font-weight:bold;
+}
+
+@media(max-width:600px){
+    .container img{
+        width:150px;
+        height:150px;
+    }
+     h1{
+        font-size:1.6rem;
+    }
+    p{
+        font-size:1rem;
+    }
+}
+</style>
+</head>
+
+<body>
+<script>
+for(let i=0;i<30;i++){
+    let heart=document.createElement("div");
+    heart.className="heart";
+    heart.innerHTML="❤";
+    heart.style.left=Math.random()*100+"vw";
+    heart.style.fontSize=(15+Math.random()*25)+"px";
+    heart.style.animationDuration=(4+Math.random()*4)+"s";
+    document.body.appendChild(heart);
+}
+</script>
+
+<div class="container">
+    <img src="./images/sis.jpg.jpeg" alt="Lovely Sis">
+
+    <h1>🎉 Happy Birthday Lovely Sis 🎂</h1>
+
+    <p>You are a blessing in my life, my best friend, and my forever support ❤️</p>
+    <p>May your day be filled with happiness, laughter, and endless love ✨</p>
+
+    <button onclick="showMessage()">Click for Special Message 🎁</button>
+
+    <div id="message">
+        I am so lucky to have you as my sister 💖  
+        May all your dreams come true today and always! 🎂✨  
+        I love you so much, Lovely Sis ❤️
+    </div>
+</div>
+
+<script>
+function showMessage(){
+    document.getElementById("message").style.display="block";
+}
+</script>
+
+</body>
+</html>
